@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">Spring Boot Tutorial</title>
+  <desc id="d">Banner: a cup of coffee with steam rising and a green leaf on the cup.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+    <g transform="rotate(-4 740 210)">
+      <path d="M700 110 q-22 -26 0 -50 M750 100 q-22 -26 0 -50 M800 110 q-22 -26 0 -50" fill="none" stroke="#1F3B3A" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+      <ellipse cx="748" cy="322" rx="170" ry="22" fill="#1F3B3A" opacity="0.18"/>
+      <ellipse cx="748" cy="312" rx="170" ry="22" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="5"/>
+      <path d="M840 176 q64 -4 64 46 q0 50 -76 50" fill="none" stroke="#1F3B3A" stroke-width="22"/>
+      <path d="M840 176 q64 -4 64 46 q0 50 -76 50" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M642 140 H858 L838 290 Q834 312 812 312 H688 Q666 312 662 290 Z" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M646 170 H854 L850 204 H650 Z" fill="#E86A4F"/>
+      <ellipse cx="750" cy="140" rx="108" ry="18" fill="#8A5A3C" stroke="#1F3B3A" stroke-width="5"/>
+      <path d="M750 286 C 708 262, 712 222, 750 212 C 788 222, 792 262, 750 286 Z" fill="#3E8E7E" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M750 284 V226" stroke="#1F3B3A" stroke-width="3"/>
+    </g>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">JAVA · SPRING BOOT</text>
+    <text x="62" y="166" class="serif" font-size="36" font-weight="700" fill="#1F3B3A">Spring Boot Tutorial</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">跟著做一遍 Java Spring Boot</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="60" height="34" rx="17" fill="#F6DCD2"/><text x="94" y="256" text-anchor="middle" fill="#1F3B3A">Java</text><rect x="136" y="234" width="121" height="34" rx="17" fill="#CFE6DC"/><text x="197" y="256" text-anchor="middle" fill="#1F3B3A">Spring Boot</text><rect x="269" y="234" width="86" height="34" rx="17" fill="#D6E8EE"/><text x="312" y="256" text-anchor="middle" fill="#1F3B3A">教學筆記</text></g>
+  </g>
+</svg>
